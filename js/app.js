@@ -7,7 +7,7 @@ import {
 import { Vault, WrongSecret, makeBackup, openBackup, looksLikeBackup } from './vault.js';
 import { PHASES, PHASE_ORDER, LATE_INFO, ABOUT_ESTIMATES } from './content.js';
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const AUTO_LOCK_MS = 60 * 1000;
 const MOOD = ['Low', 'Flat', 'Okay', 'Good', 'Great'];
 const ENERGY = ['Drained', 'Low', 'Steady', 'Good', 'High'];
