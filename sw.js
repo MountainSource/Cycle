@@ -1,6 +1,6 @@
 // Cycle — service worker. Caches the app so it works fully offline.
 // Bump CACHE whenever any file changes so phones pick up the new version.
-const CACHE = 'cycle-v1.0.0';
+const CACHE = 'cycle-v1.0.1';
 const FILES = [
   './',
   './index.html',
